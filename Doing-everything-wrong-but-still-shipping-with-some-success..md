@@ -60,5 +60,34 @@ Not developing on minspec hardware
  - drain on motivation
  - user dissapointment
  - but hey.. you shipped something atleast.
+- staxelnet
+ - too much data, steam networking couldnt/wouldnt keep up
+ - loads of engineering
+ - risks
+ - costs
+ - monitoring
+ - future obligations
+- XNA
+ - no source code (!)
+ - FNA 
+  - source code :)
+  - goals not entirely aligned
+  - black screen issues (opengl ?)
+- crashes
+ - bad nvidia driver
+ - virusscanners
+ - not following minspec requirements
+- skills
+ - trying to challenge myself at my expertice
+ - instead of focussing on filling/compensating for gaps
+ - hiring specialists did (mostly) not really work
 
-  
+
+Summed up:
+- too many moving parts
+- too incremental
+- pushing too many technical fronts
+- dont use cef
+- dont do a staxelnet
+- build on minspec
+- motivation, vision, persistence, DIY attitude
