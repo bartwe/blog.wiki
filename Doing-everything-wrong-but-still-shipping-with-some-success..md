@@ -17,16 +17,48 @@ Not developing on minspec hardware
   - serverside lighting and lod mens far more data per tile
 - maxing out disk (size and speed)
   - chunks too small make for lots of access and reduced compression
+  - too large for cloudsaves and such
 - flaws in c#/.net
   - stelemref
   - gc
   - mono bugs
-
 - garbage collection
   - framedrops
   - many months of coding to get most everything to use allocatots and pools
    - causes inefficient use due to no reuse due to typesafety
    - don't work with built in types
   - increased overhead due to gc
-Database
--tried sqlite, but too single threaded, no query pipelining
+- database
+  - tried sqlite, but too single threaded, no query pipelining
+  - fighting with virusscanners, dropbox, nas and other disk weirdness
+  - transactionality
+  - compaction
+- ui
+  - moddability
+  - avoid having the programmers make the ui..
+  - cef/awesomium
+    - didn't really allow for artists to build ui
+    - extra dependencies
+    - portability
+    - resources
+    - syncing textures
+    - latency
+    - async/desync 
+- taking far too long
+  - made the game a net loss
+  - cycles of motivation
+  - shifting vision
+  - computers didn't get much faster, doubleedged blade
+  - losing the audience
+- beta builds, conventions, stepping stones
+  - many intermediate versions that aren't the final vision
+  - shortterm solutions with long term impact
+  - iteration
+  - having to break things that work 
+- cutting features, keep cutting features
+ - drain on vision
+ - drain on motivation
+ - user dissapointment
+ - but hey.. you shipped something atleast.
+
+  
