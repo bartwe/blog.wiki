@@ -81,6 +81,11 @@ Not developing on minspec hardware
  - trying to challenge myself at my expertice
  - instead of focussing on filling/compensating for gaps
  - hiring specialists did (mostly) not really work
+- Why c#
+ - really short buildtimes compared to c++
+ - great ide
+ - lots of developer ergonomics
+ - great to debug
 
 
 Summed up:
