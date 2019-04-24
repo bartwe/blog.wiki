@@ -87,6 +87,15 @@ Not developing on minspec hardware
  - lots of developer ergonomics
  - great to debug
 
+Interresting tech:
+
+Server side lod
+pathfinding hierarchy
+original lighting
+Staxelnet
+Voxel corner combination meshes
+Limiting how much geometry gets uploaded per frame
+Mesh Buffer compating
 
 Summed up:
 - too many moving parts
